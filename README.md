@@ -31,17 +31,17 @@ The Level 1 script is stored inside `Scenes/Level1.tscn`.
 
 ## About this repository
 
-This repository shows the game's code and scenes, some information such as the API key are not included. The project therefore does not run from these files alone. To play it, use the itch.io link above.
+All the files of the game are here (code, scenes, images and sounds), except the private leaderboard key. It was removed so players cannot cheat on scores.
 
-The private leaderboard key was removed so players cannot cheat on scores.
+The project opens in Godot 4.3, but the leaderboard does not work without the key. To play the game, use the itch.io link above.
 
 This project was recovered from the exported game with GDRE Tools, so the original code comments are missing.
 
 ## Credits
 
 - Game by Ayhan Onder
-- Some tutorial channels used during the development: https://www.youtube.com/@Brackeys
-https://www.youtube.com/@NetNinja
-
+- Some tutorial channels used during the development:
+  - https://www.youtube.com/@Brackeys
+  - https://www.youtube.com/@NetNinja
 - Leaderboard plugin: [SilentWolf](https://silentwolf.com)
 - Images and audio: from the internet and AI tools 
